@@ -1,6 +1,6 @@
 {
   "name": "team-core",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Gemeinsame Basis aller Teams: grill-me, prompt-schreiben, Grundregeln, Routing (welches Team wofür) und Agent-Leiste über dem Eingabefeld.",
   "author": {
     "name": "Tobias Scharner"

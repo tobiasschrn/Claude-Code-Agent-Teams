@@ -25,7 +25,7 @@ Bei Animation, Reel, Logo-Animation, Produktvideo, Motion Ad immer Fall A.
 - Alles, was so beantwortet ist, nicht mehr fragen.
 
 ### 4. grill-me-Runde
-- Lade den Skill `anthropic-skills:grill-me` und folge ihm: **eine Frage pro Runde mit AskUserQuestion**, 2–4 konkrete
+- Lade den Skill `team-core:grill-me` und folge ihm: **eine Frage pro Runde mit AskUserQuestion**, 2–4 konkrete
   Optionen, deine Empfehlung als erste Option mit „(empfohlen)“.
 - Fragen aus `faelle.md` für den Fall, in der dort angegebenen Reihenfolge, nur die noch offenen.
 - Frag nur, was das Ergebnis wirklich ändert. Stopp, wenn jeder Hüllen-Abschnitt gefüllt, bewusst „– entfällt“ oder
