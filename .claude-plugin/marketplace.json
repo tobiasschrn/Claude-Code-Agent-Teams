@@ -1,0 +1,47 @@
+{
+  "name": "tobias-team",
+  "owner": {
+    "name": "Tobias Scharner"
+  },
+  "metadata": {
+    "description": "Agent-Teams für Claude Code: Design, Build, Research, Content, Motion, INSY. Jedes Team = Einstiegs-Skill + Subagents + gemeinsame Regeln.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "team-core",
+      "source": "./plugins/team-core",
+      "description": "Gemeinsame Basis aller Teams: grill-me (Fragerunde), Grundregeln (Freigaben, Git, Lernprotokoll)."
+    },
+    {
+      "name": "design",
+      "source": "./plugins/design",
+      "description": "Design-Team für Web, Social, Print, Brand/Logo und Präsentationen: Briefer, Scout, Art Director, Web-Designer, Grafik-Designer, Kritiker."
+    },
+    {
+      "name": "build",
+      "source": "./plugins/build",
+      "description": "Build-Team für Web-Apps (Next.js/React), Mac/iOS (Swift) und Skripte: Scout, Planer, Web-Entwickler, Allround-Entwickler, Tester, Reviewer. Git nur mit Ja."
+    },
+    {
+      "name": "research",
+      "source": "./plugins/research",
+      "description": "Research-Team: Second Brain, Web, Community und Trends. Planer, Sammler (parallel), Prüfer, Autor. Bericht mit Quellen als Notiz."
+    },
+    {
+      "name": "content",
+      "source": "./plugins/content",
+      "description": "Content-Team: Social-Texte, Marketing- und Kundentexte, Video-Skripte. Stratege, Texter, Lektor."
+    },
+    {
+      "name": "motion",
+      "source": "./plugins/motion",
+      "description": "Motion-Team: Motion Graphics, Reels, Logo-Animationen, 3D-Produktshots (Blender/Remotion) mit sechs Agents."
+    },
+    {
+      "name": "insy",
+      "source": "./plugins/insy",
+      "description": "INSY-Team (HTL Villach): SQL/MongoDB-Aufgaben mit echten Abfragen, Screenshots, Erklärungen und Review."
+    }
+  ]
+}

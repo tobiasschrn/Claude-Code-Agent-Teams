@@ -1,0 +1,8 @@
+{
+  "name": "build",
+  "version": "0.1.0",
+  "description": "Build-Team für Code: Web-Apps (Next.js/React), Mac/iOS (Swift), Skripte und Automatisierung. Scout, Planer, Web-Entwickler, Allround-Entwickler, Tester, Reviewer. Git nur mit Ja.",
+  "author": { "name": "Tobias Scharner" },
+  "license": "MIT",
+  "dependencies": ["team-core"]
+}

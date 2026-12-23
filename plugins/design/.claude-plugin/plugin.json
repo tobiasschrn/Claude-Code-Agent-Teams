@@ -1,0 +1,12 @@
+{
+  "name": "design",
+  "version": "0.2.1",
+  "description": "Design-Team für Web (Mockup + Tokens), Social-Media-Grafiken, Print, Brand/Logo und Präsentationen. Eigene Doktrin mit Pflicht-Bildebene, Illustrator, drei Richtungen zur Wahl, Geschmacks-Bibliothek als Maßstab, Kritiker mit Wirkungsprüfung, zwei Freigabe-Stopps.",
+  "author": {
+    "name": "Tobias Scharner"
+  },
+  "license": "MIT",
+  "dependencies": [
+    "team-core"
+  ]
+}

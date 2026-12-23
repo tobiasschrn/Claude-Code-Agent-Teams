@@ -1,0 +1,8 @@
+{
+  "name": "motion",
+  "version": "0.1.0",
+  "description": "Motion-Team: Motion Graphics, SaaS-/Produkt-Animationen, Reels, Logo-Animationen, 3D-Produktshots (Blender bei 3D, Remotion bei 2D). Brief-Reviewer, Asset-Scout, Storyboarder, Builder, Reviewer, Sound.",
+  "author": { "name": "Tobias Scharner" },
+  "license": "MIT",
+  "dependencies": ["team-core"]
+}
