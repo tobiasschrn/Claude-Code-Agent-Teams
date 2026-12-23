@@ -1,6 +1,6 @@
 ---
 name: team-grundregeln
-description: Gemeinsame Regeln aller Agent-Teams von tobias-team (Design, Build, Research, Content, Motion, INSY). Wird von jedem Einstiegs-Skill zu Beginn gelesen. Regelt Größe der Aufgabe, Freigabe-Stopps, Git, persönliche Einstellungen, eigene Regeln, Dazulernen, Widersprüche und Modelle.
+description: Gemeinsame Regeln aller Agent-Teams von claude-code-agent-teams (Design, Build, Research, Content, Motion, INSY). Wird von jedem Einstiegs-Skill zu Beginn gelesen. Regelt Größe der Aufgabe, Freigabe-Stopps, Git, persönliche Einstellungen, eigene Regeln, Dazulernen, Widersprüche und Modelle.
 ---
 
 # Grundregeln für alle Teams

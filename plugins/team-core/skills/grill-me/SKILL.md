@@ -1,6 +1,6 @@
 ---
 name: grill-me
-description: Fragerunde vor jeder Team-Aufgabe (Stufe 0 jedes Einstiegs-Skills von tobias-team). Fragt die Person so lange einzeln per Auswahl-Popup aus, bis Ziel, Umfang, Grenzen und offene Entscheidungen geklärt sind. Auch direkt nutzbar, wenn jemand „grill me“ sagt oder einen Plan durchfragen lassen will.
+description: Fragerunde vor jeder Team-Aufgabe (Stufe 0 jedes Einstiegs-Skills von claude-code-agent-teams). Fragt die Person so lange einzeln per Auswahl-Popup aus, bis Ziel, Umfang, Grenzen und offene Entscheidungen geklärt sind. Auch direkt nutzbar, wenn jemand „grill me“ sagt oder einen Plan durchfragen lassen will.
 ---
 
 # grill-me (Team-Version)

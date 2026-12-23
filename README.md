@@ -1,4 +1,4 @@
-# tobias-team
+# Claude Code Agent Teams
 
 Agent-Teams für Claude Code. Jedes Team ist ein Plugin mit einem **Einstiegs-Skill** (erkennt die Aufgabe, fragt
 nach, holt Freigaben), mehreren **Subagents** mit enger Rolle und eigenen **Regeln**. Alles, was ein Team braucht,
@@ -19,19 +19,19 @@ Jedes Team-Plugin bringt `team-core` als Abhängigkeit automatisch mit, damit ko
 ## Einrichten: diesen Prompt in Claude Code einfügen
 
 ```text
-Richte mir die Agent-Teams aus dem GitHub-Repo tobiasschrn/tobias-team ein.
+Richte mir die Agent-Teams aus dem GitHub-Repo tobiasschrn/Claude-Code-Agent-Teams ein.
 
 1. Prüfe, ob git installiert ist (ein GitHub-Konto brauche ich nicht).
 2. Führe aus:
-   claude plugin marketplace add tobiasschrn/tobias-team
-   claude plugin install design@tobias-team
-   claude plugin install build@tobias-team
-   claude plugin install research@tobias-team
-   claude plugin install content@tobias-team
-   claude plugin install motion@tobias-team
+   claude plugin marketplace add tobiasschrn/Claude-Code-Agent-Teams
+   claude plugin install design@claude-code-agent-teams
+   claude plugin install build@claude-code-agent-teams
+   claude plugin install research@claude-code-agent-teams
+   claude plugin install content@claude-code-agent-teams
+   claude plugin install motion@claude-code-agent-teams
    (team-core kommt automatisch mit. insy nur, wenn ich an der HTL Villach bin.)
    Gibt es den Befehl claude im Terminal nicht oder ist er veraltet, zeig mir den Weg in der Desktop-App:
-   + neben dem Eingabefeld → Plugins → Add marketplace → tobiasschrn/tobias-team → Teams hinzufügen.
+   + neben dem Eingabefeld → Plugins → Add marketplace → tobiasschrn/Claude-Code-Agent-Teams → Teams hinzufügen.
 3. Lies die Datei skills/einrichten/SKILL.md im installierten Plugin team-core und mach die Einrichtung danach.
 
 Das wird mitinstalliert: alle Agenten, Team-Skills, Regeln, Geschmacks-Referenzen in Worten, Schriften, Skripte, Agenten-Leiste.
@@ -45,8 +45,8 @@ Vorlieben. Meine Vorlieben kommen nur in Dateien auf meinem Rechner, das GitHub-
 
 Danach einen neuen Chat öffnen und eine Aufgabe beschreiben.
 
-In der Desktop-App geht das Installieren auch über **+** → **Plugins** → **Add marketplace** `tobiasschrn/tobias-team`.
-Updates holen: `claude plugin marketplace update tobias-team`, dann `claude plugin update <team>@tobias-team`.
+In der Desktop-App geht das Installieren auch über **+** → **Plugins** → **Add marketplace** `tobiasschrn/Claude-Code-Agent-Teams`.
+Updates holen: `claude plugin marketplace update claude-code-agent-teams`, dann `claude plugin update <team>@claude-code-agent-teams`.
 
 ## Was dabei ist und was du brauchst
 

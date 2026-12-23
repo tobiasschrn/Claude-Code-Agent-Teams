@@ -1,4 +1,4 @@
-# Agent-Teams (Plugin-Marketplace tobias-team)
+# Agent-Teams (Plugin-Marketplace claude-code-agent-teams)
 
 Gilt nur für den Haupt-Chat; als Subagent diesen Abschnitt ignorieren.
 
