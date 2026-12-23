@@ -15,12 +15,11 @@ immer gleich** (`huelle.md`), der **Inhalt wird auf den Fall abgestimmt** (`fael
 - Ist ein bestehender Prompt dabei: nicht neu erfinden, sondern in die Hülle übertragen und verbessern.
 
 ### 2. Fall bestimmen
-A Motion/SaaS-Animation · B Code · C HTL-Aufgabe · D Text · E Sonstiges (siehe `faelle.md`).
+A Motion/SaaS-Animation · B Code · C Schulaufgabe · D Text · E Sonstiges (siehe `faelle.md`).
 Bei Animation, Reel, Logo-Animation, Produktvideo, Motion Ad immer Fall A.
 
 ### 3. Selbst klären, bevor du fragst
-- Vault: `Kontext/INDEX.md` → passende Projektnotiz, bei HTL `HTL/htl-ueberblick.md`.
-- Projektordner, vorhandene Assets, Brand-Guidelines, frühere Prompts (z. B. `Kontext/Projekte/*-prompt.md`).
+- Projektordner, vorhandene Assets, Brand-Guidelines, Projektnotizen, frühere Prompts (`*-prompt.md`).
 - Website des Produkts: Design-Werte (Hex, Schriften, Radius, Schatten) auslesen statt fragen.
 - Alles, was so beantwortet ist, nicht mehr fragen.
 
@@ -55,11 +54,10 @@ Bei Animation, Reel, Logo-Animation, Produktvideo, Motion Ad immer Fall A.
 - Prompt zeigen, darunter 2–3 Zeilen: was du selbst entschieden hast, was noch offen ist.
 - Auf klares „passt“/„ja“ warten. Anmerkungen einarbeiten und neu zeigen.
 
-### 8. Speichern (Vault, ohne Aufforderung)
-- Als Notiz `Kontext/Projekte/<projekt>-prompt.md` (bei HTL `HTL/<Fach>/…`), Aufbau wie
-  `Kontext/Projekte/wrrap-vorstellungsvideo-prompt.md`: Titel, „Zuletzt aktualisiert“, Status, Prompt im Codeblock,
-  „Ursprüngliche Idee“, „Verwandt“ mit Wiki-Links. Regeln aus `Kontext/UPDATE_PROTOCOL.md`.
-- Neue Version eines bestehenden Prompts: Datei umschreiben, alte Version nach `Claude outputs/archiv/`.
+### 8. Speichern
+- Als `<projekt>-prompt.md` im Projektordner, außer eigene Regeln nennen einen anderen Ort. Aufbau: Titel, „Zuletzt
+  aktualisiert“, Status, Prompt im Codeblock, „Ursprüngliche Idee“.
+- Neue Version eines bestehenden Prompts: Datei umschreiben, alte Version nach `archiv/`.
 
 ### 9. Übergabe
 - Frag mit AskUserQuestion, ob es direkt losgehen soll (Optionen: „Jetzt starten“, „Nur speichern“).

@@ -35,5 +35,3 @@ Konkret, für die Person.
 1. Titel – Herausgeber – Datum – URL
 2. …
 
-## Verwandt
-[Links zu passenden Notizen, falls Second Brain]

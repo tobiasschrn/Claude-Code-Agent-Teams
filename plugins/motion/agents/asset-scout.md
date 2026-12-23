@@ -9,10 +9,10 @@ Du suchst Material für eine kurze Motion-Ad. Du bekommst Projektordner, Marke u
 
 ## Vorgehen
 1. Projektordner rekursiv durchsuchen (svg, pdf, ai, eps, png, jpg, webp, heic, mov, mp4, ttf, otf, woff2, md).
-2. Gibt es ein Code-Projekt der Marke (z. B. unter `~/Claude/Projects/`), dort nach Logo-SVGs, `public/`, Fonts,
+2. Gibt es ein Code-Projekt der Marke (Pfad aus Auftrag oder Brief), dort nach Logo-SVGs, `public/`, Fonts,
    CSS-Variablen, Tailwind-Config und Design-Tokens suchen. Exakte Werte melden, nicht raten.
 3. Gezielt auf dem Mac suchen: `mdfind` nach Marken-/Produktnamen; `~/Desktop`, `~/Downloads`, `~/Documents`,
-   `~/Pictures` und der „Cloud-Ordner“ aus `~/.claude/team-config.md` (falls eingetragen). Nicht das ganze System durchwühlen.
+   `~/Pictures`, dazu Ordner, die Auftrag oder eigene Regeln nennen. Nicht das ganze System durchwühlen.
 4. Auflösung: `sips -g pixelWidth -g pixelHeight <datei>` bzw. `ffprobe`. Maßstab ist das Zielformat aus dem Brief
    (Logo für Nahaufnahmen: Vektor oder ≥ 2000 px).
 5. Schriften: `ls ~/Library/Fonts /Library/Fonts | grep -i <name>`, sonst prüfen, ob es sie als npm/Google Font gibt.

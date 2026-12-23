@@ -1,7 +1,7 @@
 # Fall-Bausteine
 
 Die Hülle bleibt immer gleich. Pro Fall kommen diese Unterpunkte in die Abschnitte und diese Fragen in die
-grill-me-Runde (nur stellen, was du nicht selbst aus Ordner, Vault oder Website beantworten kannst).
+grill-me-Runde (nur stellen, was du nicht selbst aus Ordner, Dateien oder Website beantworten kannst).
 
 ---
 
@@ -46,7 +46,7 @@ und was die Person schon geliefert hat.
 | Abschnitt | Unterpunkte |
 |---|---|
 | AUFTRAG | was gebaut/geändert wird, in welchem Repo (absoluter Pfad), Stack |
-| KONTEXT | bestehender Code, relevante Dateien, Vault-Projektnotiz, Deploy (z. B. Railway) |
+| KONTEXT | bestehender Code, relevante Dateien, Projektnotizen, Deploy (z. B. Railway) |
 | ZIEL | Nutzerverhalten, das danach funktioniert (Given/When/Then), Akzeptanzkriterien |
 | INHALT | Funktionen in Reihenfolge, Datenmodell, Schnittstellen |
 | FORMAT | Dateien/Struktur, Sprache, Tests ja/nein |
@@ -55,27 +55,27 @@ und was die Person schon geliefert hat.
 | TON | – entfällt |
 | QUALITÄTSKONTROLLE | Tests, Lint, im Browser prüfen, Screenshot |
 | REGELN | nicht anfassen, nicht committen/pushen ohne Freigabe, keine Secrets |
-| ABGABE | geänderte Dateien, Kurzbericht, Vault-Update |
+| ABGABE | geänderte Dateien, Kurzbericht |
 
 **grill-me:** Ziel aus Nutzersicht · Repo/Stelle · Akzeptanzkriterien · was nicht verändert werden darf · Commit/Deploy ja/nein.
 
 ---
 
-## C. HTL-Aufgabe (Regeln aus `HTL/htl-ueberblick.md` im Vault beachten)
+## C. Schulaufgabe (Vorgaben der Schule beachten)
 
 | Abschnitt | Unterpunkte |
 |---|---|
 | AUFTRAG | Fach, Aufgabennummer, Abgabeform |
-| KONTEXT | Angabe wortwörtlich oder Pfad, Theoriekapitel, Vorlage (z. B. insy-aufgaben-vorlage) |
+| KONTEXT | Angabe wortwörtlich oder Pfad, Theoriekapitel, Vorlage, falls vorhanden |
 | ZIEL | alle Unterpunkte der Angabe nummeriert |
 | INHALT | pro Unterpunkt: was geliefert wird |
-| FORMAT | Notiz im Vault `HTL/<Fach>/`, Dateityp der Abgabe, Screenshots |
+| FORMAT | Dokument, Ablageort, Dateityp der Abgabe, Screenshots |
 | STIL | Begriffe aus dem Theoriekapitel, kurz, eigene Worte |
 | ABLAUF | Reihenfolge der Unterpunkte, ggf. Skill (z. B. `insy-aufgabe`) |
 | TON | – entfällt |
 | QUALITÄTSKONTROLLE | jeder Unterpunkt abgehakt, echte Ausgaben statt erfundener |
 | REGELN | nichts erfinden, Vorlage einhalten |
-| ABGABE | Dateien + Vault-Notiz |
+| ABGABE | Dateien |
 
 **grill-me:** Angabe vollständig? · Abgabeform/Termin · welche Vorlage · was schon erledigt ist.
 

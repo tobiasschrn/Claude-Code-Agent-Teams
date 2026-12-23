@@ -1,7 +1,7 @@
 # Research-Regeln
 
 ## Quellen
-- **Reihenfolge:** 1. Second Brain und eigene Dateien (was weiß die Person schon?), 2. Primärquellen (Hersteller,
+- **Reihenfolge:** 1. Eigene Dateien der Person (was weiß die Person schon?), 2. Primärquellen (Hersteller,
   Behörden, Gesetze, Studien, offizielle Statistik), 3. seriöse Medien und Fachseiten, 4. Community (Reddit, YouTube,
   X, Foren) für Erfahrungen und Meinungen, 5. Trends (letzte 30 Tage).
 - **Community-Werkzeuge:** Gibt es in der Sitzung Werkzeuge für Reddit, YouTube-Transkripte, X oder Trends (z. B.

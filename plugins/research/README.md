@@ -1,6 +1,6 @@
 # research
 
-Research-Team: Recherche mit Quellen aus Second Brain, Web, Community (Reddit/YouTube/X) und aktuellen Trends. Planer, Sammler, Prüfer, Autor. Ergebnis: Kurzantwort im Chat + Bericht als Notiz.
+Research-Team: Recherche mit Quellen aus Web, Community (Reddit/YouTube/X) und aktuellen Trends. Planer, Sammler, Prüfer, Autor. Ergebnis: Kurzantwort im Chat + Bericht als Notiz.
 
 **Skills:** `research:research`
 

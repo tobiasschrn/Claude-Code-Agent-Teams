@@ -9,7 +9,7 @@ Der cinematic Motion-Workflow, aufgeteilt auf Subagents. Kit: `<skill>/`
 (scripts, templates, references, `brief-template.md`, Regeln in `ORIGINAL-cinematic.md`). Lies `ORIGINAL-cinematic.md`
 einmal zu Beginn. Dieser Skill legt fest, **wer wann was macht**.
 
-**Pfade:** `<skill>` = Ordner dieser Datei (Kit: scripts, templates, references). `<prompt-schreiben>` = Ordner des Skills `team-core:prompt-schreiben`. Jeder Agent-Auftrag beginnt mit `<skill> = <absoluter Pfad>` (und bei brief-reviewer zusätzlich `<prompt-schreiben> = …`). Persönliches aus `~/.claude/team-config.md`: „sfx-Pack“ (Ordner mit Soundeffekten) und „Cloud-Ordner“ (für die Asset-Suche). Grundregeln: `team-core:team-grundregeln`.
+**Pfade:** `<skill>` = Ordner dieser Datei (Kit: scripts, templates, references). `<prompt-schreiben>` = Ordner des Skills `team-core:prompt-schreiben`. Jeder Agent-Auftrag beginnt mit `<skill> = <absoluter Pfad>` (und bei brief-reviewer zusätzlich `<prompt-schreiben> = …`). Persönliches aus `~/.claude/team-config.md`: „sfx-Pack“ (Ordner mit Soundeffekten). Grundregeln: `team-core:team-grundregeln`.
 
 **Herzstück ist `brief.md`** im Projektordner, eine ausgefüllte Kopie von `brief-template.md`. Sie ist die einzige
 Quelle für alle Agents. Jeder Auftrag an einen Agent lautet im Kern: „Projektordner `<Pfad>`, lies `brief.md`, mach

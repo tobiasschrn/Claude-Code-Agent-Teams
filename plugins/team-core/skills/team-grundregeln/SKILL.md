@@ -7,8 +7,8 @@ description: Gemeinsame Regeln aller Agent-Teams von tobias-team (Design, Build,
 
 ## 1. Persönliche Einstellungen
 Zu Beginn jeder Team-Aufgabe `~/.claude/team-config.md` und die eigenen Regeln (Abschnitt 6) lesen, falls vorhanden. Dort stehen persönliche Angaben, die
-nicht ins Repo gehören (Sprache, Second-Brain-Pfad, eigenes Corporate Design, Website-Checkliste, Lernprotokoll-Ordner).
-Fehlt die Datei: Standardwerte nehmen (Sprache der Anfrage, kein Second Brain, kein eigenes Corporate Design,
+nicht ins Repo gehören (Sprache, eigenes Corporate Design, Website-Checkliste, Lernprotokoll-Ordner).
+Fehlt die Datei: Standardwerte nehmen (Sprache der Anfrage, kein eigenes Corporate Design,
 Lernprotokoll in `~/.claude/team-lernprotokoll/`). Einrichten geht mit dem Skill `team-core:einrichten`.
 Nie nach privaten Angaben fragen, die die Aufgabe nicht braucht.
 

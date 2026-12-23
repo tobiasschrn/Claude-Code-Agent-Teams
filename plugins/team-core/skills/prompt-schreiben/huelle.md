@@ -12,7 +12,7 @@ KONTEXT
 - Worum es geht, für wen, warum jetzt.
 - Erlaubte Fakten (nur diese dürfen vorkommen, nichts dazuerfinden):
   - …
-- Quellen: Ordner, Dateien, Vault-Notizen, URLs (absolute Pfade).
+- Quellen: Ordner, Dateien, Notizen, URLs (absolute Pfade).
 
 ZIEL
 - Wie sieht „fertig und gut“ aus, in einem Satz.
@@ -46,7 +46,7 @@ REGELN
 - Was Claude selbst entscheiden darf und was nicht.
 
 ABGABE
-- Welche Dateien mit welchem Namen, wohin, was zusätzlich (Bestätigungen, Liste der Änderungen, Vault-Notiz).
+- Welche Dateien mit welchem Namen, wohin, was zusätzlich (Bestätigungen, Liste der Änderungen).
 
 ENTSCHIEDEN
 - Was Claude beim Schreiben selbst festgelegt hat (z. B. weil die Person „entscheid du“ gesagt hat), je eine Zeile

@@ -21,7 +21,6 @@ mitgeben, sie gehen den Regeln hier vor. Korrekturen und Widersprüche nach `tea
 3. **Gleichzeitig in einer Nachricht:** `insy:screenshots` und `insy:theorie` (die Notiz verweist schon auf die Bildnamen).
 4. `insy:reviewer` → Fix-Liste. Muss- und Sollte-Punkte an den zuständigen Agent geben (bei Query-Änderungen danach
    auch Screenshots und Text neu), dann erneut `insy:reviewer`. Höchstens 3 Runden, Ziel: keine Muss-Punkte.
-5. Abschluss im Haupt-Chat: Embeds gegen `screenshots/` prüfen (`ls`), Notiz in INDEX und `htl-ueberblick` verlinken
-   (UPDATE_PROTOCOL), der Person kurz berichten: Ergebnis, Note des Reviewers, was nicht automatisch getestet wurde.
+5. Abschluss im Haupt-Chat: Embeds gegen `screenshots/` prüfen (`ls`), der Person kurz berichten: Ergebnis, Note des Reviewers, was nicht automatisch getestet wurde.
 
 Screenshot-Werkzeuge (echte Oberfläche): `scripts/pgadmin_shot.mjs` (PostgreSQL in pgAdmin, Query Tool) und `scripts/compass_shot.mjs` (MongoDB in Compass). Bilder **nur für Abfragen mit Rückgabewert** (SELECT, find, aggregate, countDocuments, explain); CREATE/INSERT/UPDATE/DELETE/drop/createIndex ohne Bild und ohne Embed in der Notiz.

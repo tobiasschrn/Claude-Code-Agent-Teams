@@ -40,8 +40,6 @@ Das wird mitinstalliert: alle Agenten, Team-Skills, Regeln, Geschmacks-Referenze
 Das muss ich selbst haben: Node.js ab 22 und Chrome, Edge oder Brave. Für Motion zusätzlich ffmpeg und Python 3 mit numpy, Pillow und scipy.
 Das ist optional: Blender (nur 3D), opencv-python (Animation in gefilmtes Material), poppler (Druck-PDFs prüfen), die Skills
 remotion-best-practices und pptx, der Dienst context7.
-Das ist nicht dabei: Tobias' Notizen, sein Corporate Design, seine Referenzbilder und seine Soundeffekte. Dafür nehme ich
-eigene Sachen oder die Standardwerte.
 
 Prüfe, was mir fehlt, und frag mich, bevor du ein Programm installierst. Stell mir danach die fünf kurzen Fragen zu meinen
 Vorlieben. Meine Vorlieben kommen nur in Dateien auf meinem Rechner, das GitHub-Repo bleibt unverändert.
@@ -52,7 +50,7 @@ Danach einen neuen Chat öffnen und eine Aufgabe beschreiben.
 In der Desktop-App geht das Installieren auch über **+** → **Plugins** → **Add marketplace** `tobiasschrn/tobias-team`.
 Updates holen: `claude plugin marketplace update tobias-team`, dann `claude plugin update <team>@tobias-team`.
 
-## Was dabei ist und was nicht
+## Was dabei ist und was du brauchst
 
 | | Was | Team |
 |---|---|---|
@@ -66,7 +64,6 @@ Updates holen: `claude plugin marketplace update tobias-team`, dann `claude plug
 | **Optional** | context7 (aktuelle Doku) | build |
 | **Optional** | Skill `remotion-best-practices` | motion |
 | **Optional** | Agent Reach, last30days (sonst normale Websuche) | research |
-| **Nicht dabei** | Second Brain, Corporate Design, Referenzbilder und Soundeffekte von Tobias, alle Zugangsdaten | – |
 
 Beim ersten INSY-Lauf installiert das Team nach Rückfrage `playwright-core` in seinen Skriptordner.
 
@@ -84,7 +81,6 @@ Lege `~/.claude/team-config.md` an. Die Teams lesen sie zu Beginn, sie bleibt au
 ```markdown
 # Team-Einstellungen
 - Sprache: Deutsch (Österreich)
-- Second Brain: /Pfad/zum/Vault (Notizen hier ablegen; leer = keines)
 - Eigenes Corporate Design: /Pfad/zur/datei.md (gilt nur bei eigenen Projekten)
 - Geschmacks-Bibliothek: /Pfad/zum/ordner (geschmack.md + Referenzbilder in Unterordnern; Maßstab fürs Design-Team)
 - Website-Checkliste: /Pfad/zur/checkliste.md
@@ -93,7 +89,6 @@ Lege `~/.claude/team-config.md` an. Die Teams lesen sie zu Beginn, sie bleibt au
 
 ## Motion
 - sfx-Pack: /Pfad/zu/Soundeffekten (leer = Sound wird im Code erzeugt)
-- Cloud-Ordner: /Pfad/für/Asset-Suche
 
 ## INSY
 - INSY-Ordner: /Pfad/zu/den/Abgaben

@@ -1,6 +1,6 @@
 ---
 name: zuteiler
-description: Startet jede INSY-Aufgabe (Skill insy-aufgabe). Liest Angabe und passendes Theoriekapitel auf insy.htl-villach.at, schreibt plan.md mit Theorie-Auszug, Testdaten-Vorschlag und Zuteilung jedes Unterpunkts an insy:queries, insy:screenshots und insy:theorie. Ändert keine Vault-Notizen.
+description: Startet jede INSY-Aufgabe (Skill insy-aufgabe). Liest Angabe und passendes Theoriekapitel auf insy.htl-villach.at, schreibt plan.md mit Theorie-Auszug, Testdaten-Vorschlag und Zuteilung jedes Unterpunkts an insy:queries, insy:screenshots und insy:theorie. Ändert keine Notizen.
 tools: ["Read", "Write", "Grep", "Glob", "Bash", "WebFetch"]
 model: sonnet
 ---
