@@ -3,7 +3,7 @@
 Eine Regel-Quelle für das ganze Design-Team. Widerspricht etwas anderes dieser Datei, gilt diese Datei.
 Ausnahme: ein freigegebener Brief oder ein vorhandenes Corporate Design des Kunden. **Bestehende Marke schlägt Geschmack.**
 Medienspezifische Regeln: `web.md` und `grafik.md`. Prüfliste für den Kritiker: `kritik-checkliste.md`.
-Geschmack und Niveau: `geschmack-standard.md` plus die persönliche Geschmacks-Bibliothek aus `~/.claude/team-config.md`.
+Geschmack und Niveau: `geschmack-standard.md` und `referenzen.md` (gelten immer) plus die persönliche Geschmacks-Bibliothek aus `~/.claude/team-config.md`.
 
 ## 1. Haltung
 - **Entscheiden statt absichern.** Jede Arbeit hat eine klare Richtung, keinen Durchschnitt aus allem.
@@ -68,6 +68,8 @@ Finanzen = navy-gold, Tech = dunkel mit Neon), ist es der erste Reflex. Neu denk
     die Teile nebeneinander sofort als ein System erkennt. Gemeint sind Ausrichtung und Wiederholung, keine
     eingezeichneten Hilfslinien.
   - Neue Designs für eine bestehende Marke übernehmen deren Raster.
+  - **Fluchtlinien:** wenige gemeinsame Kanten über die ganze Arbeit. Fast gleiche Kanten sind ein Fehler, ebenso eigene
+    Spaltenverhältnisse je Abschnitt. Illustrationen an der sichtbaren Kante ausrichten.
   - **Nicht zwingend** bei Einzelstücken ohne Serie (z. B. eine einzelne Story, ein freies Plakat) oder wenn Brief oder
     Bildidee etwas Freies verlangen. Dann gilt nur das Raster der einzelnen Arbeit.
 - **Ein Blickfang pro Fläche.** Was ist das Erste, Zweite, Dritte, das man sieht? Wenn alles laut ist, ist nichts laut.
@@ -92,11 +94,22 @@ Finanzen = navy-gold, Tech = dunkel mit Neon), ist es der erste Reflex. Neu denk
 - Keine erfundenen Logos, Kundenstimmen, Zahlen oder Auszeichnungen.
 
 ## 7. Verboten (sofort umbauen, wenn es auftaucht)
+- **Überschrift mit Untertext darunter.** Kein kleinerer, grauer oder erklärender Satz unter einer Überschrift, auch nicht
+  bei Zwischentiteln, Karten, Listeneinträgen, Preisen oder Knöpfen. Das ist das klassischste KI-Muster. Die Überschrift
+  steht allein, danach kommt sofort die Sache selbst (Termin, Tabelle, Bild, Fließtext). Wichtiges aus dem Untertext kommt
+  dorthin, wo man es braucht, der Rest fällt weg. Umbauen heißt nicht, dasselbe Paar anders zu verkleiden (daneben, in
+  Klammern, als Überzeile).
+  *Ausnahmen:* Der Brief der Person verlangt es ausdrücklich, oder die zweite Zeile ist Pflicht- bzw. Sachinformation
+  einer Textsorte (Filmtitel und Regie, Buchtitel und Autor:in, Datum und Ort auf dem Plakat).
+- Hero nach Schema: Titel + ein Satz + zwei Knöpfe. Stattdessen trägt die Bildidee den Einstieg.
+- Slogan-Überschriften, die nichts sagen. Eine Überschrift nennt die Sache.
+- Abschnitte, die alle gleich gebaut sind (Überschrift, Text, Knopf) oder reihum weiß und hellgrau hinterlegt werden.
+- Trennpunkt-Zeilen als Infoblock („A · B · C“) und abgerundete Kästen um alles.
 - Farbverlauf-Text (Gradient auf Schrift).
 - Farbige Seitenstreifen links an Karten, Listen oder Hinweisboxen.
 - Glas-/Blur-Karten als Standard-Deko.
 - Gleich große Karten mit Icon + Titel + Text in endloser Wiederholung.
-- „Große Zahl + kleines Label + Verlauf“-Statistikblöcke als Füllmaterial.
+- „Große Zahl + kleines Label“-Blöcke, mit oder ohne Verlauf. Preise und Daten stehen als normale Zeile oder Tabelle.
 - Kleine gesperrte Versal-Überzeilen über jedem Abschnitt („ÜBER UNS“, „LEISTUNGEN“), und 01/02/03 vor jedem
   Abschnitt, wenn es keine echte Reihenfolge ist.
 - Emojis als Icons, Stockfoto-Händeschütteln, generische 3D-Blobs.

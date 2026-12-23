@@ -24,7 +24,8 @@ wissen, was zu tun ist.
 
 ## Marketing, Website, SEO
 - Nutzen vor Merkmal: was hat die Kundin davon? Belege (Zahlen, Beispiele) statt Superlative.
-- Website: Überschrift = Versprechen, Unterzeile = wie/für wen, dann Belege, dann Handlung. Pro Seite ein Hauptziel.
+- Website: Die Überschrift nennt die Sache und steht allein, **ohne Unterzeile oder erklärenden Satz darunter** (KI-Muster).
+  Danach sofort Inhalt: Termine, Preise, Belege, Handlung. Pro Seite ein Hauptziel. Keine Slogans als Überschrift.
 - SEO: Suchbegriff natürlich in Titel, erster Absatz, einer Zwischenüberschrift und Meta-Beschreibung (max. ca.
   155 Zeichen). Für Menschen schreiben, nicht für Suchmaschinen. Antworten auf echte Fragen (gut für KI-Suche).
 - Sponsor- und Angebotstexte: Gegenleistung konkret (Reichweite, Platzierung, Anzahl), Pakete klar, Kontakt eindeutig.
@@ -43,5 +44,9 @@ wissen, was zu tun ist.
 - Fremde Texte nicht kopieren; Zitate kurz und mit Quelle.
 
 ## KI-Spuren
+**Verboten:** Überschrift mit Untertext darunter, in jedem Format (Website, Slide, Flyer, Karte, Liste). Ausnahme nur, wenn der
+Brief es verlangt oder die zweite Zeile Sachinformation ist (Datum und Ort, Autor:in). Der vorgegebene zweizeilige
+Thumbnail-Text ist nicht gemeint.
+
 Jeder Text geht durch die Prüfung aus `referenzen/ki-spuren.md`. Typische Tells (Gedankenstrich-Ketten, „nicht nur …
 sondern auch“, Dreierlisten aus Reflex, „Tauche ein in …“, übertriebene Adjektive, Schlussfloskeln) entfernen.

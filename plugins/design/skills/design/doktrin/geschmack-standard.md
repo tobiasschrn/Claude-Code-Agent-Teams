@@ -2,7 +2,8 @@
 
 Diese acht Prinzipien stammen aus guten Plakaten, Illustrationen, Layouts, Brand-Systemen und Feeds. Die persönliche
 Geschmacks-Bibliothek der Person (Pfad in `~/.claude/team-config.md`, Datei `geschmack.md` plus Bilder in Unterordnern)
-geht vor und zeigt das konkrete Niveau. Ohne Bibliothek gilt nur diese Datei.
+geht vor und zeigt das konkrete Niveau. Ohne Bibliothek zeigt `referenzen.md` das Niveau: 34 Arbeiten in Worten, je
+mit Wirkung, typischem Fehler und Regel. Beide Dateien gelten immer.
 
 1. **Eine Bildidee trägt das Design.** Ein starkes Bild oder eine Illustration im Mittelpunkt, nicht nur Typo.
 2. **Idee statt Deko.** Doppelbilder und Metaphern: Filmstreifen wird Gesichtsprofil, Wege werden Pfeile, Ballons

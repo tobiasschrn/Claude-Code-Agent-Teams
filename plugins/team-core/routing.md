@@ -13,6 +13,7 @@ Für jede Arbeitsaufgabe in Claude Code ist eines dieser Teams zuständig. Start
 | Animationen, Motion Graphics, Reels, Logo-Animation, 3D-Produktshots | Motion | motion:motion |
 | INSY-Aufgaben (HTL Villach, SQL/MongoDB) | INSY | insy:insy-aufgabe |
 | Unklare Rohidee, Prompt formulieren | – | team-core:prompt-schreiben |
+| Teams einrichten, Programme prüfen, Vorlieben ändern | – | team-core:einrichten |
 
 Regeln:
 - Kleine Aufgaben (ein Satz, ein Tippfehler, eine kurze Frage): nicht automatisch ein Team starten, sondern mit AskUserQuestion fragen: „Ganzes Team“ oder „Direkt erledigen“.

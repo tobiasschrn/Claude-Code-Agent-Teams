@@ -25,6 +25,9 @@ für beide Engines gleich.
 **Der Haupt-Chat (du) macht:** mit der Person reden, Fragen stellen, Freigaben einholen, `brief.md` schreiben und pflegen,
 Agents starten, Ergebnisse zusammenfassen. Subagents können die Person nicht fragen.
 
+**Eigene Regeln der Person** (`~/.claude/team-regeln/alle.md` und `motion.md`, falls vorhanden): lesen, jedem Agent-Auftrag
+mitgeben, sie gehen den Regeln hier vor. Korrekturen und Widersprüche nach `team-core:team-grundregeln` Abschnitt 6 klären.
+
 ## Modus (steht in brief.md, Abschnitt 1)
 - **Mit Freigaben (Standard):** Stopp nach Brief, Storyboard, Vorschau und Sound. Nur ein klares „ja“, „passt“ oder
   „go“ ist Freigabe; Anmerkungen nicht.

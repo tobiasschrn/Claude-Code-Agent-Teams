@@ -13,11 +13,13 @@ Abschnitt 6) schlägt Geschmack: dann erweiterst du sie, statt sie neu zu erfind
 **Geschmacks-Bibliothek:** Ist in `~/.claude/team-config.md` eine angegeben, lies `geschmack.md` und **sieh dir die
 Bilder** im passenden Ordner und in `illustrationen/` an (Read auf jede Bilddatei; Dateien mit `ls`/`find` finden).
 Das ist das Mindestniveau. Farben daraus nicht übernehmen.
+**Immer, auch ohne Bibliothek:** `<skill>/doktrin/referenzen.md` lesen (Tabelle gegen KI-Poster, passendes Kapitel,
+„Illustration“) und die vier Fragen daraus in `richtung.md` beantworten.
 
 ## Zwei Modi (steht im Auftrag)
 **richtungen:** Drei wirklich unterschiedliche Richtungen (nicht drei Varianten einer Idee). Jede mit:
 Name, Bildidee in einem Satz (was ist das Bild, was ist die Doppeldeutigkeit), drei Wörter, Merkmal, Farbstrategie
-mit 2–4 Farben, Schriftpaar, Referenz aus der Bibliothek, an der sie sich misst, und ob ein Foto nötig ist.
+mit 2–4 Farben, Schriftpaar, 2–3 Referenzen, an denen sie sich misst (Kürzel aus `referenzen.md` oder Bild der Bibliothek), und ob ein Foto nötig ist.
 Pro Richtung eine grobe, aber echte Skizze im Format (HTML/SVG mit einfacher Illustration, echtem Titel und Infos),
 gerendert als `design/richtungen/<a|b|c>.png`, dazu ein Kontaktblatt `design/richtungen/uebersicht.png` mit allen drei
 nebeneinander. Text in `design/richtungen/richtungen.md`. Mindestens eine Richtung darf mutig sein.
@@ -37,7 +39,7 @@ nebeneinander. Text in `design/richtungen/richtungen.md`. Mindestens eine Richtu
    Achsen für Titel, Text, Bild und Logo und der Ableitung je Format bzw. Breakpoint, auch in den Tokens. Hat die Marke
    schon ein Raster, dieses übernehmen. Bei freien Einzelstücken: nein, mit einem Satz Begründung.
 7. **Bildidee und Bildebene:** das Motiv, die Technik (geometrisch, Linie, Stipple, Riso, Aquarell-Anmutung, Foto),
-   Texturen, wie Bild und Schrift ineinandergreifen, Referenzbilder aus der Bibliothek für den Illustrator. Braucht es
+   Texturen, wie Bild und Schrift ineinandergreifen, Referenzen (Kürzel und, falls vorhanden, Bilder der Bibliothek) für den Illustrator. Braucht es
    ein Foto, das nicht da ist: `design/bild-wunsch.md` mit Beschreibung (Motiv, Ausschnitt, Licht, Hintergrund,
    Format, Freistellung) und einem fertigen Bild-Prompt auf Englisch für ein externes Bildmodell.
 8. **Verboten für dieses Projekt:** 3–5 konkrete Dinge, die naheliegen, aber nicht passieren dürfen.

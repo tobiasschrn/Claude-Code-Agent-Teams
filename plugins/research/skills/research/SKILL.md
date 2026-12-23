@@ -11,6 +11,9 @@ Arbeitsordner, `recherche-plan.md`, Aufgabe und `<skill>/regeln.md`.
 
 Zu Beginn: `team-core:team-grundregeln` und `~/.claude/team-config.md` lesen (Second-Brain-Pfad und Ablageregeln).
 
+**Eigene Regeln der Person** (`~/.claude/team-regeln/alle.md` und `research.md`, falls vorhanden): lesen, jedem Agent-Auftrag
+mitgeben, sie gehen den Regeln hier vor. Korrekturen und Widersprüche nach `team-core:team-grundregeln` Abschnitt 6 klären.
+
 ## Ablauf
 
 ### 0. Größe und Fragerunde

@@ -2,7 +2,7 @@
 
 Gemeinsame Basis aller Teams: grill-me, prompt-schreiben, Grundregeln, Routing (welches Team wofür) und Agent-Leiste über dem Eingabefeld.
 
-**Skills:** `team-core:grill-me`, `team-core:prompt-schreiben`, `team-core:team-grundregeln`
+**Skills:** `team-core:einrichten`, `team-core:grill-me`, `team-core:prompt-schreiben`, `team-core:team-grundregeln`
 
 Installation, Einstellungen (`~/.claude/team-config.md`) und Voraussetzungen: siehe README im Hauptordner des Repos.
 

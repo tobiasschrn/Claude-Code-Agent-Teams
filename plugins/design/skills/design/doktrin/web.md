@@ -25,6 +25,9 @@ Zuerst entscheiden, welches Register gilt (steht in `richtung.md`).
 
 ## 3. Layout und Responsive
 - Mobile zuerst denken, Desktop ausbauen. Pflicht-Breiten: 390, 768, 1024, 1440.
+- **Tablet ist eine eigene Ansicht**, kein vergrößertes Handy: Kopf, Logo und Navigation wachsen mit dem Inhalt, ab 768 px
+  volle Navigation statt „Menü“, wenn sie passt. Listen und Szenen nutzen die Breite.
+- Breiten mit `100%` statt `100vw` rechnen (Scrollleiste), sonst entsteht seitlicher Überlauf.
 - Flexbox für eine Richtung, Grid für zwei. Responsive Grids ohne Breakpoints: `repeat(auto-fit, minmax(…, 1fr))`.
 - Größen fließend mit `clamp()`. Große Titel höchstens ca. 6rem.
 - `text-wrap: balance` für Titel, `text-wrap: pretty` für Fließtext.

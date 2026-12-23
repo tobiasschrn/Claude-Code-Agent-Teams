@@ -1,6 +1,6 @@
 {
   "name": "research",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Research-Team: Recherche mit Quellen aus Second Brain, Web, Community (Reddit/YouTube/X) und aktuellen Trends. Planer, Sammler, Prüfer, Autor. Ergebnis: Kurzantwort im Chat + Bericht als Notiz.",
   "author": { "name": "Tobias Scharner" },
   "license": "MIT",

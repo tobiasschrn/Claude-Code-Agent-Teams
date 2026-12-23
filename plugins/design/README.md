@@ -13,4 +13,6 @@ Installation, Einstellungen (`~/.claude/team-config.md`) und Voraussetzungen: si
 ## Geschmacks-Bibliothek (optional, empfohlen)
 Ein Ordner mit Referenzbildern in Unterordnern (z. B. `plakat-print/`, `illustrationen/`, `social-media/`) und einer
 `geschmack.md`, die pro Bild sagt, was gut ist. Pfad in `~/.claude/team-config.md` als „Geschmacks-Bibliothek“ eintragen.
-Art Director, Illustrator, Designer und Kritiker messen sich daran. Ohne Bibliothek gilt `doktrin/geschmack-standard.md`.
+Art Director, Illustrator, Designer und Kritiker messen sich daran. Ohne Bibliothek gelten `doktrin/geschmack-standard.md` und
+`doktrin/referenzen.md` (34 gute Arbeiten in Worten, mit Wirkung, typischem Fehler und Regel). Das Team startet also
+nie ohne Maßstab.

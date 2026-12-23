@@ -15,6 +15,9 @@ Projektordner, Pfad zu `plan.md`, Stufe/Aufgabe, Regeln `<skill>/regeln/build-re
 Zu Beginn: `team-core:team-grundregeln` und `~/.claude/team-config.md` lesen. Gibt die Projekt-`CLAUDE.md` oder ein
 README Regeln vor (Befehle, Stil, Deploy), gelten sie zusätzlich und gehen bei Widerspruch vor.
 
+**Eigene Regeln der Person** (`~/.claude/team-regeln/alle.md` und `build.md`, falls vorhanden): lesen, jedem Agent-Auftrag
+mitgeben, sie gehen den Regeln hier vor. Korrekturen und Widersprüche nach `team-core:team-grundregeln` Abschnitt 6 klären.
+
 ## Grenzen
 - **Git, Push, Deploy, Veröffentlichen, Pakete global installieren, Datenbanken migrieren: nur nach ausdrücklichem Ja.**
   Auch Commits. Vorher genau sagen, was passiert (Branch, Dateien, Ziel). Projekte, bei denen ein Push auf `main` live

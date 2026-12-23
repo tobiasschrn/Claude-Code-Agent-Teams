@@ -12,6 +12,9 @@ Texte sehr kurz halten (Ergebnis 1 Satz, Warum 1–2 Sätze), Notiz ohne Datum/V
 - Arbeitsordner: `<insy-arbeit>/aufgabe-NN/` (plan.md, queries.md, screenshots.md)
 - Datenbanken: Docker/OrbStack-Container `postgres` (User aus `team-config.md`, Eintrag „Postgres-User“) und `mongo`. Läuft OrbStack nicht: die Person bitten, es zu starten.
 
+**Eigene Regeln der Person** (`~/.claude/team-regeln/alle.md` und `insy.md`, falls vorhanden): lesen, jedem Agent-Auftrag
+mitgeben, sie gehen den Regeln hier vor. Korrekturen und Widersprüche nach `team-core:team-grundregeln` Abschnitt 6 klären.
+
 ## Ablauf (Haupt-Chat startet die Agents, gibt jedem Angabetext + beide Ordner + Aufgabennummer mit)
 1. `insy:zuteiler` → plan.md. Kurz prüfen, ob die Zuteilung zur Angabe passt.
 2. `insy:queries` → queries.md + Abgabedatei.

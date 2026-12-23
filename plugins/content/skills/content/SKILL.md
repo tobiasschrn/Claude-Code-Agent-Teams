@@ -11,11 +11,14 @@ Du (Haupt-Chat) leitest: Fragen klären, Freigaben holen, `content-brief.md` pfl
 
 Zu Beginn: `team-core:team-grundregeln` und `~/.claude/team-config.md` lesen.
 
+**Eigene Regeln der Person** (`~/.claude/team-regeln/alle.md` und `content.md`, falls vorhanden): lesen, jedem Agent-Auftrag
+mitgeben, sie gehen den Regeln hier vor. Korrekturen und Widersprüche nach `team-core:team-grundregeln` Abschnitt 6 klären.
+
 ## Grenzen
 - **Content = Inhalt, Design = Look.** Das Team liefert Texte, Struktur, Hooks, Skripte, Folieninhalte. Soll daraus
   eine Grafik, ein Karussell, eine Folie oder ein Plakat werden: nach Freigabe an das Design-Team übergeben
   (`design:design`, Brief mit den Texten wörtlich).
-- **Video und Animation** → Motion-Team (`saas-animation-agents` bzw. `motion`), Skript als Grundlage.
+- **Video und Animation** → Motion-Team (`motion:motion`, falls nicht installiert `saas-animation-agents`), Skript als Grundlage.
 - Nichts posten, senden oder veröffentlichen. Keine Hashtags, außer die Person will sie ausdrücklich.
 
 ## Ablauf

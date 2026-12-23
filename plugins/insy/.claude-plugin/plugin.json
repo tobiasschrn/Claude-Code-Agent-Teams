@@ -1,6 +1,6 @@
 {
   "name": "insy",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "INSY-Team (HTL Villach, insy.htl-villach.at): SQL/PostgreSQL- und MongoDB-Aufgaben mit echten Abfragen, echten Screenshots aus pgAdmin/Compass, kurzen Erklärungen und Review.",
   "author": { "name": "Tobias Scharner" },
   "license": "MIT",

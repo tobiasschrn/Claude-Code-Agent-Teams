@@ -7,6 +7,8 @@
 - **Design umsetzen:** `design/tokens.css` bzw. `tokens.json` als einzige Quelle für Farben, Schriften, Abstände
   (in Tailwind-Theme oder CSS-Variablen übernehmen). Mockup und `uebergabe.md` genau umsetzen, inklusive Zustände,
   Breakpoints und Bewegungen. Keine eigenen Werte erfinden. Abweichungen nur mit Begründung im Plan.
+- **Keine KI-Muster ergänzen:** keine Untertexte unter Überschriften, keine Hero-Sätze, Karten-Raster oder Überzeilen, die
+  nicht im Mockup stehen. Fehlt ein Mockup, gilt die Verbotsliste in Abschnitt 7 der Design-Doktrin.
 - **Barrierefreiheit:** semantisches HTML, Fokus sichtbar, Labels an Formularfeldern, Alt-Texte, Tastaturbedienung.
 - **Leistung:** Bilder in richtiger Größe und modernem Format, Schriften selbst gehostet bzw. `next/font`, kein
   unnötiges Client-JS, Lazy Loading unterhalb des sichtbaren Bereichs.

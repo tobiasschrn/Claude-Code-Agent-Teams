@@ -11,7 +11,7 @@ starten, Ergebnisse zusammenfassen. Agents können niemanden fragen und kennen d
 **Dieser Skill-Ordner** (`<skill>`) ist der Ordner dieser Datei. Jeder Agent-Auftrag beginnt mit der Zeile
 `<skill> = <absoluter Pfad dieses Ordners>`, weil die Agents `<skill>` in ihren Anweisungen verwenden. Dazu die Pfade:
 - Doktrin: `<skill>/doktrin/doktrin.md`, `<skill>/doktrin/web.md`, `<skill>/doktrin/grafik.md`,
-  `<skill>/doktrin/geschmack-standard.md`
+  `<skill>/doktrin/geschmack-standard.md`, `<skill>/doktrin/referenzen.md` (34 Referenzen in Worten, immer mitgeben)
 - Geschmacks-Bibliothek der Person: Pfad aus `~/.claude/team-config.md` (Zeile „Geschmacks-Bibliothek“), sonst keine.
   Jeder Auftrag an Art Director, Illustrator, Designer und Kritiker nennt diesen Pfad.
 - Prüfliste: `<skill>/doktrin/kritik-checkliste.md`
@@ -24,10 +24,13 @@ Zu Beginn: `team-core:team-grundregeln` lesen (Größe, Freigaben, Git, Einstell
 `~/.claude/team-config.md`, falls vorhanden. Gibt es dort ein eigenes Corporate Design und ist das Projekt ein eigenes
 der Person, gilt es als Marke. Bei Kundenprojekten gilt das Corporate Design des Kunden.
 
+**Eigene Regeln der Person** (`~/.claude/team-regeln/alle.md` und `design.md`, falls vorhanden): lesen, jedem Agent-Auftrag
+mitgeben, sie gehen den Regeln hier vor. Korrekturen und Widersprüche nach `team-core:team-grundregeln` Abschnitt 6 klären.
+
 ## Was das Team macht und was nicht
 - **Macht:** Web-Mockups + Tokens, Social, Print, Brand/Logo, Präsentationen, Design-Kritik, Abgleich gebaut vs. Mockup.
-- **Macht nicht:** echten Frontend-Code (→ Build-Team; bis es das gibt, baut der Haupt-Chat nach `uebergabe.md`),
-  Texte schreiben (→ Content-Team bzw. Person liefert Text), Videos und Animationen (→ Motion-Team, `saas-animation-agents`).
+- **Macht nicht:** echten Frontend-Code (→ `build:build`, nach `uebergabe.md`),
+  Texte schreiben (→ Content-Team bzw. Person liefert Text), Videos und Animationen (→ `motion:motion`, falls nicht installiert `saas-animation-agents`).
   Fehlt Text, wird er im Brief als offen markiert und nachgefragt, nicht erfunden.
 
 ## Ablauf
@@ -95,7 +98,8 @@ was nicht geprüft werden konnte. Weiter erst bei klarer Freigabe.
 - Lernprotokoll-Eintrag (siehe Grundregeln).
 - **Geschmack lernen:** Mit AskUserQuestion fragen, was der Person am Ergebnis gefallen hat und was nicht (Optionen
   aus dem Ergebnis ableiten: Bildidee, Farben, Typo, Textur, Aufwand). Die Antwort mit Datum und Projekt unter
-  „Gelernt aus Projekten“ in `geschmack.md` der Geschmacks-Bibliothek eintragen (falls vorhanden).
+  „Gelernt aus Projekten“ in `geschmack.md` der Geschmacks-Bibliothek eintragen (falls vorhanden). Soll etwas generell
+  gelten: als eigene Regel nach Grundregeln Abschnitt 6 (nachfragen, Widersprüche klären).
 
 ## Nur Kritik oder Abgleich
 Will die Person nur eine Bewertung („Schau dir mein Design an“, „Passt die gebaute Seite zum Mockup?“): keine
