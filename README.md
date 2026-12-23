@@ -18,12 +18,10 @@ Jedes Team-Plugin bringt `team-core` als Abhängigkeit automatisch mit, damit ko
 
 ## Einrichten: diesen Prompt in Claude Code einfügen
 
-Das Repo ist privat. Vorher die Einladung auf GitHub annehmen und im Terminal bei GitHub angemeldet sein (`gh auth login`).
-
 ```text
-Richte mir die Agent-Teams aus dem privaten GitHub-Repo tobiasschrn/tobias-team ein.
+Richte mir die Agent-Teams aus dem GitHub-Repo tobiasschrn/tobias-team ein.
 
-1. Prüfe, ob ich bei GitHub angemeldet bin und das Repo lesen darf. Wenn nicht, sag mir genau, was ich tun muss.
+1. Prüfe, ob git installiert ist (ein GitHub-Konto brauche ich nicht).
 2. Führe aus:
    claude plugin marketplace add tobiasschrn/tobias-team
    claude plugin install design@tobias-team
@@ -108,4 +106,4 @@ prüfen und zeigt das Ergebnis zur zweiten Freigabe. Nichts wird ohne Ja committ
 Agent-Leiste: erscheint über dem Eingabefeld, sobald ein Team startet; `/agents-leiste` blendet sie ein und aus.
 
 ## Lizenzen
-Eigener Code und Texte: MIT. Fremdes Material siehe `THIRD_PARTY.md`.
+Eigener Code und Texte: MIT. Fremdes Material, darunter die Vorlage des Motion-Teams, fällt nicht darunter: siehe `THIRD_PARTY.md`.

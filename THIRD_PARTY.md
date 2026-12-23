@@ -18,8 +18,9 @@ die unter anderem aus diesen Quellen bekannt sind:
 
 ## Motion-Team (`plugins/motion`)
 Kit (Skripte, Templates, Referenzen, `ORIGINAL-saas-animation.md`) stammt aus dem Skill **saas-animation**, den Tobias
-weiterentwickelt hat (`ORIGINAL-cinematic.md`). **Herkunft und Lizenz des Original-Skills sind noch nicht geklärt:
-vor einer Weitergabe außerhalb des privaten Kreises prüfen.**
+weiterentwickelt hat (`ORIGINAL-cinematic.md`). **Die Lizenz des
+Original-Skills ist nicht geklärt. Die MIT-Lizenz dieses Repos gilt deshalb nicht für das Kit.** Wer Rechte daran hat und
+eine Nennung oder Entfernung möchte, bitte ein Issue öffnen.
 
 ## Agent-Leiste (`plugins/team-core/hooks`)
 Pixel-Figuren aus Tobias' Mod `motion-band` (selbst erstellt, auf Basis des Claude-Code-Maskottchens).
